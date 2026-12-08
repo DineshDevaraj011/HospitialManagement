@@ -1,9 +1,10 @@
 import axios from 'axios';
 
-const apiBase = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
+const DEFAULT_API_URL = 'https://hospitialmanagement-1.onrender.com';
+const apiBase = (import.meta.env.VITE_API_URL || DEFAULT_API_URL).replace(/\/+$/, '');
 
 const api = axios.create({
-  baseURL: apiBase ? `${apiBase}/api` : '/api',
+  baseURL: `${apiBase}/api`,
 });
 
 api.interceptors.request.use((config) => {
