@@ -56,14 +56,16 @@ const PORT = process.env.PORT || 5050;
 
 const dbReady = connectDB().catch((err) => {
   console.error('Failed to connect to MongoDB:', err.message);
-  if (!process.env.VERCEL) process.exit(1);
+  if (!process.env.MONGO_URI) {
+    console.error('MONGO_URI environment variable is not set! Add MONGO_URI in Render Environment Variables.');
+  } else {
+    console.error('Check MongoDB Atlas Network Access (allow 0.0.0.0/0) and credentials.');
+  }
 });
 
 if (!process.env.VERCEL) {
-  dbReady.then(() => {
-    app.listen(PORT, () => {
-      console.log(`Server running on http://localhost:${PORT}`);
-    });
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Server running on port ${PORT}`);
   });
 }
 
