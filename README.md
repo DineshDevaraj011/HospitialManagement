@@ -53,6 +53,6 @@ Health Management/
    ```
 
 ## Demo Credentials (after running `npm run seed`)
-- **Admin:** `admin@123.org` / `password123`
-- **Doctor:** `doctor@123.org` / `password123`
-- **Patient:** `patient@123.org` / `password123`
+- **Admin:** `admin@carepulse.org` / `password123`
+- **Doctor:** `doctor@carepulse.org` / `password123`
+- **Patient:** `patient@carepulse.org` / `password123`
