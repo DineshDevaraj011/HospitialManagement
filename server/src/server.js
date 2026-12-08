@@ -13,8 +13,24 @@ import adminRoutes from './routes/adminRoutes.js';
 
 dotenv.config();
 
+const allowedOrigins = [
+  'http://localhost:5173',
+  'http://localhost:5174',
+  ...(process.env.CLIENT_URL ? process.env.CLIENT_URL.split(',').map((s) => s.trim()) : []),
+];
+
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173', credentials: true }));
+app.use(
+  cors({
+    origin(origin, callback) {
+      if (!origin || allowedOrigins.includes(origin) || /\.vercel\.app$/.test(origin)) {
+        return callback(null, true);
+      }
+      return callback(null, false);
+    },
+    credentials: true,
+  })
+);
 app.use(express.json());
 
 app.get('/api/health', (_req, res) => {
@@ -32,13 +48,20 @@ app.use(errorHandler);
 
 const PORT = process.env.PORT || 5050;
 
-connectDB()
-  .then(() => {
+const dbReady = connectDB().catch((err) => {
+  console.error('Failed to connect to MongoDB:', err.message);
+  if (!process.env.VERCEL) process.exit(1);
+});
+
+if (!process.env.VERCEL) {
+  dbReady.then(() => {
     app.listen(PORT, () => {
       console.log(`Server running on http://localhost:${PORT}`);
     });
-  })
-  .catch((err) => {
-    console.error('Failed to connect to MongoDB:', err.message);
-    process.exit(1);
   });
+}
+
+export default async function handler(req, res) {
+  await dbReady;
+  return app(req, res);
+}
