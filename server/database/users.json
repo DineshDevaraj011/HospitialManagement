@@ -129,7 +129,7 @@
     "_id": "6b166398d54489fc0b3b5ad1",
     "name": "DINESH D",
     "email": "dineshyt50@gmail.com",
-    "password": "$2a$10$KPgtSnDDgl9KQHDNQxBB2u5JT2H8GqdbWmLOmG.48NyNqnzS6JbqS",
+    "password": "$2a$10$NKm/P/uam2Zj1NjIh6rYTupeYMNfu3w2OG6G7EefMSpROawS7DgW.",
     "role": "patient",
     "phone": "06379482040",
     "gender": "Male",
@@ -140,7 +140,7 @@
     "resetToken": null,
     "resetTokenExpires": null,
     "createdAt": "2026-12-07T07:43:20.002Z",
-    "updatedAt": "2026-12-07T07:43:20.002Z",
+    "updatedAt": "2026-12-08T04:20:51.625Z",
     "__v": 0
   },
   {

@@ -154,5 +154,176 @@
     "createdAt": "2026-12-07T15:53:32.040Z",
     "updatedAt": "2026-12-07T15:53:32.040Z",
     "__v": 0
+  },
+  {
+    "_id": "6b1785ca28d1c89c895da5f1",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "appointment": "6b1785ca28d1c89c895da5ef",
+    "invoiceNumber": "INV-690858",
+    "items": [
+      {
+        "description": "Consultation - Dr. Marcus Chen",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:21:30.884Z",
+    "updatedAt": "2026-12-08T04:21:30.884Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b1785d528d1c89c895da607",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "appointment": "6b1785d528d1c89c895da605",
+    "invoiceNumber": "INV-701567",
+    "items": [
+      {
+        "description": "Consultation - Dr. Meera Krishnan",
+        "amount": 650
+      }
+    ],
+    "totalAmount": 650,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:21:41.572Z",
+    "updatedAt": "2026-12-08T04:21:41.572Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17869228d1c89c895da640",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "appointment": "6b17869228d1c89c895da63e",
+    "invoiceNumber": "INV-890374",
+    "items": [
+      {
+        "description": "Consultation - Dr. Ananya Rao",
+        "amount": 750
+      }
+    ],
+    "totalAmount": 750,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:24:50.384Z",
+    "updatedAt": "2026-12-08T04:24:50.384Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b1786b328d1c89c895da66e",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "appointment": "6b1786b328d1c89c895da66c",
+    "invoiceNumber": "INV-923184",
+    "items": [
+      {
+        "description": "Consultation - Dr. Julian Brooks",
+        "amount": 600
+      }
+    ],
+    "totalAmount": 600,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:25:23.193Z",
+    "updatedAt": "2026-12-08T04:25:23.193Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17873328d1c89c895da68b",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "appointment": "6b17873328d1c89c895da689",
+    "invoiceNumber": "INV-051859",
+    "items": [
+      {
+        "description": "Consultation - Dr. Hannah Kim",
+        "amount": 750
+      }
+    ],
+    "totalAmount": 750,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:27:31.863Z",
+    "updatedAt": "2026-12-08T04:27:31.863Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17875a28d1c89c895da6b0",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "appointment": "6b17875a28d1c89c895da6ae",
+    "invoiceNumber": "INV-090778",
+    "items": [
+      {
+        "description": "Consultation - Dr. Vikram Mehta",
+        "amount": 900
+      }
+    ],
+    "totalAmount": 900,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:28:10.786Z",
+    "updatedAt": "2026-12-08T04:28:10.786Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17898028d1c89c895da788",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b17898028d1c89c895da786",
+    "invoiceNumber": "INV-640221",
+    "items": [
+      {
+        "description": "Consultation - Dr. Marcus Chen",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:37:20.231Z",
+    "updatedAt": "2026-12-08T04:37:20.231Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17898e28d1c89c895da79e",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b17898e28d1c89c895da79c",
+    "invoiceNumber": "INV-654073",
+    "items": [
+      {
+        "description": "Consultation - Dr. Meera Krishnan",
+        "amount": 650
+      }
+    ],
+    "totalAmount": 650,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:37:34.077Z",
+    "updatedAt": "2026-12-08T04:37:34.077Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b178ae628d1c89c895da7c6",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b178ae628d1c89c895da7c4",
+    "invoiceNumber": "INV-998442",
+    "items": [
+      {
+        "description": "Consultation - Dr. Elena Rostova",
+        "amount": 650
+      }
+    ],
+    "totalAmount": 650,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-08T04:43:18.446Z",
+    "updatedAt": "2026-12-08T04:43:18.446Z",
+    "__v": 0
   }
 ]

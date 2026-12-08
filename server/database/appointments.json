@@ -11,7 +11,8 @@
     "notes": "",
     "__v": 0,
     "createdAt": "2026-12-01T07:51:41.423Z",
-    "updatedAt": "2026-12-07T07:33:05.100Z"
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b0e7c8da8a858aa10b91e7b",
@@ -25,7 +26,8 @@
     "notes": "",
     "__v": 0,
     "createdAt": "2026-12-01T07:51:41.423Z",
-    "updatedAt": "2026-12-01T07:57:20.395Z"
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b0e7c8da8a858aa10b91e7c",
@@ -39,7 +41,8 @@
     "notes": "",
     "__v": 0,
     "createdAt": "2026-12-01T07:51:41.423Z",
-    "updatedAt": "2026-12-01T07:57:20.395Z"
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b1662ddd54489fc0b3b59e4",
@@ -52,8 +55,9 @@
     "status": "Completed",
     "notes": "",
     "createdAt": "2026-12-07T07:40:13.437Z",
-    "updatedAt": "2026-12-07T12:49:29.888Z",
-    "__v": 0
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "__v": 0,
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b16ac5895758e285518f977",
@@ -66,8 +70,9 @@
     "status": "Completed",
     "notes": "",
     "createdAt": "2026-12-07T12:53:44.730Z",
-    "updatedAt": "2026-12-07T12:54:16.758Z",
-    "__v": 0
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "__v": 0,
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b16ad0495758e285518fa5a",
@@ -80,8 +85,9 @@
     "status": "Completed",
     "notes": "",
     "createdAt": "2026-12-07T12:56:36.280Z",
-    "updatedAt": "2026-12-07T13:04:03.165Z",
-    "__v": 0
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "__v": 0,
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b16af9395758e285518fb39",
@@ -94,8 +100,9 @@
     "status": "Completed",
     "notes": "",
     "createdAt": "2026-12-07T13:07:31.412Z",
-    "updatedAt": "2026-12-07T15:51:21.750Z",
-    "__v": 0
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "__v": 0,
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b16d66a95758e285518fbb9",
@@ -105,11 +112,12 @@
     "date": "2026-12-08",
     "slot": "09:00 AM",
     "reason": "General Consultation",
-    "status": "Scheduled",
+    "status": "Completed",
     "notes": "",
     "createdAt": "2026-12-07T15:53:14.738Z",
-    "updatedAt": "2026-12-07T15:53:14.738Z",
-    "__v": 0
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "__v": 0,
+    "attendance": "Not Attended"
   },
   {
     "_id": "6b16d67b95758e285518fbd0",
@@ -119,10 +127,146 @@
     "date": "2026-12-08",
     "slot": "09:00 AM",
     "reason": "General Consultation",
-    "status": "Scheduled",
+    "status": "Completed",
     "notes": "",
     "createdAt": "2026-12-07T15:53:31.934Z",
-    "updatedAt": "2026-12-07T15:53:31.934Z",
+    "updatedAt": "2026-12-08T04:21:13.713Z",
+    "__v": 0,
+    "attendance": "Not Attended"
+  },
+  {
+    "_id": "6b1785ca28d1c89c895da5ef",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "doctor": "6b0e7c8da8a858aa10b91e76",
+    "department": "6b0e7c8ca8a858aa10b91e67",
+    "date": "2026-12-08",
+    "slot": "10:00 AM",
+    "reason": "General Consultation",
+    "status": "Completed",
+    "attendance": "Not Attended",
+    "notes": "",
+    "createdAt": "2026-12-08T04:21:30.808Z",
+    "updatedAt": "2026-12-08T04:30:00.462Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b1785d528d1c89c895da605",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "doctor": "6b17816b817004e13b21a7dd",
+    "department": "6b0e7c8ca8a858aa10b91e6b",
+    "date": "2026-12-09",
+    "slot": "11:00 AM",
+    "reason": "General Consultation",
+    "status": "Rescheduled",
+    "attendance": "Pending",
+    "notes": "",
+    "createdAt": "2026-12-08T04:21:41.519Z",
+    "updatedAt": "2026-12-08T04:24:22.913Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17869228d1c89c895da63e",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "doctor": "6b17816c817004e13b21a7ed",
+    "department": "6b178094b00b1ac147884de7",
+    "date": "2026-12-08",
+    "slot": "10:00 AM",
+    "reason": "General Consultation",
+    "status": "Completed",
+    "attendance": "Not Attended",
+    "notes": "",
+    "createdAt": "2026-12-08T04:24:50.325Z",
+    "updatedAt": "2026-12-08T04:30:00.462Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b1786b328d1c89c895da66c",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "doctor": "6b0e7c8da8a858aa10b91e78",
+    "department": "6b0e7c8ca8a858aa10b91e69",
+    "date": "2026-12-08",
+    "slot": "10:00 AM",
+    "reason": "General Consultation",
+    "status": "Completed",
+    "attendance": "Not Attended",
+    "notes": "",
+    "createdAt": "2026-12-08T04:25:23.138Z",
+    "updatedAt": "2026-12-08T04:30:00.462Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17873328d1c89c895da689",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "doctor": "6b1781c22f2242192924c0ee",
+    "department": "6b178094b00b1ac147884de7",
+    "date": "2026-12-08",
+    "slot": "10:00 AM",
+    "reason": "General Consultation",
+    "status": "Completed",
+    "attendance": "Not Attended",
+    "notes": "",
+    "createdAt": "2026-12-08T04:27:31.797Z",
+    "updatedAt": "2026-12-08T04:30:00.462Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17875a28d1c89c895da6ae",
+    "patient": "6b166398d54489fc0b3b5ad1",
+    "doctor": "6b1781c22f2242192924c0e7",
+    "department": "6b178094b00b1ac147884de6",
+    "date": "2026-12-08",
+    "slot": "10:00 AM",
+    "reason": "General Consultation",
+    "status": "Completed",
+    "attendance": "Not Attended",
+    "notes": "",
+    "createdAt": "2026-12-08T04:28:10.730Z",
+    "updatedAt": "2026-12-08T04:30:00.462Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17898028d1c89c895da786",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "doctor": "6b0e7c8da8a858aa10b91e76",
+    "department": "6b0e7c8ca8a858aa10b91e67",
+    "date": "2026-12-08",
+    "slot": "11:00 AM",
+    "reason": "General Consultation",
+    "status": "Scheduled",
+    "attendance": "Pending",
+    "notes": "",
+    "createdAt": "2026-12-08T04:37:20.165Z",
+    "updatedAt": "2026-12-08T04:37:20.165Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b17898e28d1c89c895da79c",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "doctor": "6b17816b817004e13b21a7dd",
+    "department": "6b0e7c8ca8a858aa10b91e6b",
+    "date": "2026-12-08",
+    "slot": "11:00 AM",
+    "reason": "General Consultation",
+    "status": "Scheduled",
+    "attendance": "Pending",
+    "notes": "",
+    "createdAt": "2026-12-08T04:37:34.016Z",
+    "updatedAt": "2026-12-08T04:37:34.016Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b178ae628d1c89c895da7c4",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "doctor": "6b1781c22f2242192924c0de",
+    "department": "6b0e7c8ca8a858aa10b91e6b",
+    "date": "2026-12-08",
+    "slot": "11:00 AM",
+    "reason": "General Consultation",
+    "status": "Scheduled",
+    "attendance": "Pending",
+    "notes": "",
+    "createdAt": "2026-12-08T04:43:18.381Z",
+    "updatedAt": "2026-12-08T04:43:18.381Z",
     "__v": 0
   }
 ]
