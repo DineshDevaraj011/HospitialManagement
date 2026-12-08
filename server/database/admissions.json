@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea0",
+    "patient": "6b0e7c8ca8a858aa10b91e65",
+    "doctor": "6b0e7c8da8a858aa10b91e76",
+    "bed": "6b0e7c8da8a858aa10b91e9b",
+    "admissionDate": "2026-12-01",
+    "dischargeDate": "",
+    "reason": "24-hour cardiac observation",
+    "dischargeSummary": "",
+    "status": "Admitted",
+    "createdAt": "2026-12-01T07:51:41.816Z",
+    "updatedAt": "2026-12-01T07:51:41.816Z",
+    "__v": 0
+  }
+]

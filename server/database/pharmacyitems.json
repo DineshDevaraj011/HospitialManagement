@@ -1,0 +1,41 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea3",
+    "name": "Paracetamol 500mg",
+    "sku": "MED-002",
+    "category": "Analgesic",
+    "stock": 1200,
+    "unitPrice": 4,
+    "expiryDate": "2028-01-15",
+    "supplier": "Apex Remedies",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.873Z",
+    "updatedAt": "2026-12-01T07:51:41.873Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea4",
+    "name": "Amoxicillin 500mg",
+    "sku": "MED-003",
+    "category": "Antibiotic",
+    "stock": 320,
+    "unitPrice": 18,
+    "expiryDate": "2027-04-20",
+    "supplier": "MedCore Pharma",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.873Z",
+    "updatedAt": "2026-12-01T07:51:41.873Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea2",
+    "name": "Amlodipine 5mg",
+    "sku": "MED-001",
+    "category": "Cardiology",
+    "stock": 450,
+    "unitPrice": 12,
+    "expiryDate": "2027-08-30",
+    "supplier": "MedCore Pharma",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.873Z",
+    "updatedAt": "2026-12-01T07:51:41.873Z"
+  }
+]

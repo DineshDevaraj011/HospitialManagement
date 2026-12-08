@@ -1,0 +1,33 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91e7f",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "doctor": "6b0e7c8da8a858aa10b91e76",
+    "appointment": "6b0e7c8da8a858aa10b91e7b",
+    "visitDate": "2026-12-01",
+    "diagnosis": "Mild Hypertension (Stage 1)",
+    "vitals": {
+      "bp": "136/86 mmHg",
+      "temp": "98.4 F",
+      "pulse": "76 bpm"
+    },
+    "prescriptions": [
+      {
+        "medicine": "Amlodipine 5mg",
+        "dosage": "1 tablet",
+        "frequency": "Once daily (morning)",
+        "duration": "30 days"
+      },
+      {
+        "medicine": "Atorvastatin 10mg",
+        "dosage": "1 tablet",
+        "frequency": "Once daily (night)",
+        "duration": "30 days"
+      }
+    ],
+    "notes": "Reduce sodium intake, walk 30 minutes daily, recheck BP in 4 weeks.",
+    "createdAt": "2026-12-01T07:51:41.499Z",
+    "updatedAt": "2026-12-01T07:51:41.499Z",
+    "__v": 0
+  }
+]

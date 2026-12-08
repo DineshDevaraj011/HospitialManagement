@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91e81",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "orderedBy": "6b0e7c8da8a858aa10b91e76",
+    "testName": "Lipid Profile (Complete)",
+    "category": "Biochemistry",
+    "status": "Completed",
+    "resultValue": "Total Cholesterol: 188 mg/dL, LDL: 110 mg/dL",
+    "normalRange": "< 200 mg/dL",
+    "resultSummary": "Borderline optimal. Continue dietary moderation.",
+    "reportDate": "2026-12-01",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.561Z",
+    "updatedAt": "2026-12-01T07:51:41.561Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91e82",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "orderedBy": "6b0e7c8da8a858aa10b91e76",
+    "testName": "Complete Blood Count (CBC)",
+    "category": "Hematology",
+    "status": "Completed",
+    "resultValue": "Hemoglobin: 14.4 g/dL, WBC: 6,800 /uL",
+    "normalRange": "Hb 13.5 - 17.5 g/dL",
+    "resultSummary": "All parameters within normal physiological range.",
+    "reportDate": "2026-12-01",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.562Z",
+    "updatedAt": "2026-12-01T07:51:41.562Z"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea6",
+    "name": "Nurse Clara Jenkins",
+    "role": "Nurse",
+    "department": "Cardiology ICU",
+    "shift": "Morning",
+    "phone": "+1 555-400-1010",
+    "email": "clara@carepulse.org",
+    "status": "On Duty",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.932Z",
+    "updatedAt": "2026-12-01T07:51:41.932Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea7",
+    "name": "Rahul Verma",
+    "role": "Technician",
+    "department": "Pathology Lab",
+    "shift": "Morning",
+    "phone": "+1 555-400-1011",
+    "email": "rahul@carepulse.org",
+    "status": "On Duty",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.932Z",
+    "updatedAt": "2026-12-01T07:51:41.932Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91ea8",
+    "name": "Elena Gomez",
+    "role": "Pharmacist",
+    "department": "In-House Pharmacy",
+    "shift": "Evening",
+    "phone": "+1 555-400-1012",
+    "email": "elena@carepulse.org",
+    "status": "On Duty",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.932Z",
+    "updatedAt": "2026-12-01T07:51:41.932Z"
+  }
+]

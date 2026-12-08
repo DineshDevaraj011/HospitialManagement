@@ -1,0 +1,154 @@
+[
+  {
+    "_id": "6b0e7c8ca8a858aa10b91e69",
+    "name": "Pediatrics",
+    "slug": "pediatrics",
+    "description": "Compassionate care for infants, children, and adolescents including vaccinations and NICU support.",
+    "icon": "baby",
+    "floor": "1st Floor, South Wing",
+    "phoneExt": "105",
+    "services": [
+      "Well-Baby Clinic",
+      "Immunization",
+      "Pediatric Emergency",
+      "Growth Monitoring"
+    ],
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:40.655Z",
+    "updatedAt": "2026-12-01T07:51:40.655Z"
+  },
+  {
+    "_id": "6b0e7c8ca8a858aa10b91e68",
+    "name": "Neurology",
+    "slug": "neurology",
+    "description": "Specialized diagnosis and treatment for stroke, epilepsy, migraines, movement disorders, and spine care.",
+    "icon": "brain",
+    "floor": "3rd Floor, West Wing",
+    "phoneExt": "301",
+    "services": [
+      "EEG & EMG",
+      "Stroke ICU",
+      "Epilepsy Clinic",
+      "Neuro Rehabilitation"
+    ],
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:40.655Z",
+    "updatedAt": "2026-12-01T07:51:40.655Z"
+  },
+  {
+    "_id": "6b0e7c8ca8a858aa10b91e6a",
+    "name": "Orthopedics",
+    "slug": "orthopedics",
+    "description": "Advanced bone, joint, sports injury, and minimally invasive joint replacement surgery.",
+    "icon": "bone",
+    "floor": "2nd Floor, West Wing",
+    "phoneExt": "215",
+    "services": [
+      "Joint Replacement",
+      "Arthroscopy",
+      "Fracture Care",
+      "Physiotherapy"
+    ],
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:40.656Z",
+    "updatedAt": "2026-12-01T07:51:40.656Z"
+  },
+  {
+    "_id": "6b0e7c8ca8a858aa10b91e67",
+    "name": "Cardiology",
+    "slug": "cardiology",
+    "description": "Comprehensive heart care including interventional cardiology, ECG, echocardiography, and cardiac rehabilitation.",
+    "icon": "heart",
+    "floor": "2nd Floor, East Wing",
+    "phoneExt": "201",
+    "services": [
+      "2D Echo & Doppler",
+      "Angiography",
+      "Pacemaker Clinic",
+      "Preventive Cardiology"
+    ],
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:40.652Z",
+    "updatedAt": "2026-12-01T07:51:40.652Z"
+  },
+  {
+    "_id": "6b0e7c8ca8a858aa10b91e6b",
+    "name": "Dermatology",
+    "slug": "dermatology",
+    "description": "Clinical and cosmetic dermatology for skin, hair, and nail disorders.",
+    "icon": "sparkles",
+    "floor": "1st Floor, East Wing",
+    "phoneExt": "118",
+    "services": [
+      "Allergy Testing",
+      "Laser Therapy",
+      "Acne & Scar Care",
+      "Dermatoscopy"
+    ],
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:40.656Z",
+    "updatedAt": "2026-12-01T07:51:40.656Z"
+  },
+  {
+    "_id": "6b178094b00b1ac147884de6",
+    "slug": "oncology",
+    "__v": 0,
+    "createdAt": "2026-12-08T03:59:16.669Z",
+    "description": "Multidisciplinary cancer care combining medical oncology, chemotherapy daycare, targeted immunotherapy, and palliative support.",
+    "floor": "4th Floor, East Wing",
+    "icon": "stethoscope",
+    "isActive": true,
+    "name": "Oncology",
+    "phoneExt": "401",
+    "services": [
+      "Chemotherapy Daycare",
+      "Immunotherapy",
+      "Tumor Board Review",
+      "Pain & Palliative Care"
+    ],
+    "updatedAt": "2026-12-08T03:59:16.669Z"
+  },
+  {
+    "_id": "6b178094b00b1ac147884de7",
+    "slug": "gastroenterology",
+    "__v": 0,
+    "createdAt": "2026-12-08T03:59:16.946Z",
+    "description": "Diagnosis and endoscopic treatment for liver, pancreas, gallbladder, and digestive tract disorders.",
+    "floor": "3rd Floor, East Wing",
+    "icon": "stethoscope",
+    "isActive": true,
+    "name": "Gastroenterology",
+    "phoneExt": "312",
+    "services": [
+      "Upper GI Endoscopy",
+      "Colonoscopy",
+      "ERCP & Liver Clinic",
+      "IBD Management"
+    ],
+    "updatedAt": "2026-12-08T03:59:16.946Z"
+  },
+  {
+    "_id": "6b178095b00b1ac147884de8",
+    "slug": "pulmonology",
+    "__v": 0,
+    "createdAt": "2026-12-08T03:59:16.981Z",
+    "description": "Comprehensive respiratory care for asthma, COPD, sleep apnea, interstitial lung disease, and bronchoscopy.",
+    "floor": "2nd Floor, South Wing",
+    "icon": "stethoscope",
+    "isActive": true,
+    "name": "Pulmonology",
+    "phoneExt": "224",
+    "services": [
+      "Spirometry & PFT",
+      "Sleep Study Lab",
+      "Bronchoscopy",
+      "Asthma & Allergy Clinic"
+    ],
+    "updatedAt": "2026-12-08T03:59:16.981Z"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91e9c",
+    "wardName": "General Ward A",
+    "bedNumber": "GW-102",
+    "type": "General",
+    "dailyRate": 1500,
+    "status": "Available",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.759Z",
+    "updatedAt": "2026-12-01T07:51:41.759Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91e9e",
+    "wardName": "Private Suite",
+    "bedNumber": "PVT-201",
+    "type": "Private",
+    "dailyRate": 3800,
+    "status": "Available",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.759Z",
+    "updatedAt": "2026-12-01T07:51:41.759Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91e9b",
+    "wardName": "General Ward A",
+    "bedNumber": "GW-101",
+    "type": "General",
+    "dailyRate": 1500,
+    "status": "Occupied",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.759Z",
+    "updatedAt": "2026-12-01T07:51:41.759Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91e9d",
+    "wardName": "Cardiac ICU",
+    "bedNumber": "ICU-01",
+    "type": "ICU",
+    "dailyRate": 5500,
+    "status": "Available",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.759Z",
+    "updatedAt": "2026-12-01T07:51:41.759Z"
+  }
+]

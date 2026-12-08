@@ -1,0 +1,158 @@
+[
+  {
+    "_id": "6b0e7c8da8a858aa10b91e84",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b0e7c8da8a858aa10b91e7b",
+    "invoiceNumber": "INV-2026-1001",
+    "items": [
+      {
+        "description": "Cardiology Consultation - Dr. Marcus Chen",
+        "amount": 800
+      },
+      {
+        "description": "12-Lead ECG & Lipid Profile",
+        "amount": 650
+      }
+    ],
+    "totalAmount": 1450,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.624Z",
+    "updatedAt": "2026-12-01T07:51:41.624Z"
+  },
+  {
+    "_id": "6b0e7c8da8a858aa10b91e85",
+    "patient": "6b0e7c8ca8a858aa10b91e65",
+    "appointment": "6b0e7c8da8a858aa10b91e7c",
+    "invoiceNumber": "INV-2026-1002",
+    "items": [
+      {
+        "description": "Cardiology Follow-up Consultation",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Paid",
+    "paymentMethod": "Card",
+    "paidAt": "2026-12-01T07:51:41.617Z",
+    "__v": 0,
+    "createdAt": "2026-12-01T07:51:41.625Z",
+    "updatedAt": "2026-12-01T07:51:41.625Z"
+  },
+  {
+    "_id": "6b1662ddd54489fc0b3b59e6",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b1662ddd54489fc0b3b59e4",
+    "invoiceNumber": "INV-213507",
+    "items": [
+      {
+        "description": "Consultation - Dr. Marcus Chen",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-07T07:40:13.517Z",
+    "updatedAt": "2026-12-07T07:40:13.517Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b16ac5895758e285518f979",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b16ac5895758e285518f977",
+    "invoiceNumber": "INV-024772",
+    "items": [
+      {
+        "description": "Consultation - Dr. Marcus Chen",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-07T12:53:44.778Z",
+    "updatedAt": "2026-12-07T12:53:44.778Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b16ad0495758e285518fa5c",
+    "patient": "6b16acf395758e285518fa41",
+    "appointment": "6b16ad0495758e285518fa5a",
+    "invoiceNumber": "INV-196330",
+    "items": [
+      {
+        "description": "Consultation - Dr. Sophia Patel",
+        "amount": 750
+      }
+    ],
+    "totalAmount": 750,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-07T12:56:36.335Z",
+    "updatedAt": "2026-12-07T12:56:36.335Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b16af9395758e285518fb3b",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b16af9395758e285518fb39",
+    "invoiceNumber": "INV-851457",
+    "items": [
+      {
+        "description": "Consultation - Dr. Marcus Chen",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-07T13:07:31.461Z",
+    "updatedAt": "2026-12-07T13:07:31.461Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b16d66a95758e285518fbbb",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b16d66a95758e285518fbb9",
+    "invoiceNumber": "INV-794803",
+    "items": [
+      {
+        "description": "Consultation - Dr. Marcus Chen",
+        "amount": 800
+      }
+    ],
+    "totalAmount": 800,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-07T15:53:14.807Z",
+    "updatedAt": "2026-12-07T15:53:14.807Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b16d67c95758e285518fbd2",
+    "patient": "6b0e7c8ca8a858aa10b91e63",
+    "appointment": "6b16d67b95758e285518fbd0",
+    "invoiceNumber": "INV-812032",
+    "items": [
+      {
+        "description": "Consultation - Dr. Amara Okafor",
+        "amount": 700
+      }
+    ],
+    "totalAmount": 700,
+    "status": "Unpaid",
+    "paymentMethod": "",
+    "paidAt": null,
+    "createdAt": "2026-12-07T15:53:32.040Z",
+    "updatedAt": "2026-12-07T15:53:32.040Z",
+    "__v": 0
+  }
+]
