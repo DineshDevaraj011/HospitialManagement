@@ -6,7 +6,7 @@ const isLocalhost =
 
 const DEFAULT_API_URL = isLocalhost
   ? 'http://localhost:5050'
-  : 'https://hospitialmanagement-1.onrender.com';
+  : 'https://hospitialmanagement-3.onrender.com';
 
 const apiBase = (import.meta.env.VITE_API_URL || DEFAULT_API_URL).replace(/\/+$/, '');
 
