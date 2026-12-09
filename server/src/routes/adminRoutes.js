@@ -85,11 +85,12 @@ router.post('/doctors', async (req, res, next) => {
     if (!name || !email || !departmentId || !qualification || !specialization) {
       return res.status(400).json({ message: 'Name, email, department, qualification, and specialization are required' });
     }
-    const existing = await User.findOne({ email: email.toLowerCase() });
+    const normalizedEmail = String(email).trim().toLowerCase();
+    const existing = await User.findOne({ email: normalizedEmail });
     if (existing) {
       return res.status(400).json({ message: 'A user with this email already exists' });
     }
-    const user = await User.create({ name, email, password: password || 'password123', role: 'doctor', phone });
+    const user = await User.create({ name, email: normalizedEmail, password: password || 'password123', role: 'doctor', phone });
     const dept = await Department.findById(departmentId);
     const isCardiology = dept?.slug === 'cardiology' || /cardiology/i.test(dept?.name || '');
     const defaultSlots = isCardiology

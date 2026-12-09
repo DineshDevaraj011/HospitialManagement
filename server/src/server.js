@@ -51,6 +51,25 @@ app.get('/api/health', (_req, res) => {
   });
 });
 
+app.use('/api', async (req, res, next) => {
+  if (req.path === '/health') return next();
+  if (mongoose.connection.readyState !== 1) {
+    try {
+      await dbReady;
+    } catch {
+      // handled below
+    }
+  }
+  if (mongoose.connection.readyState !== 1) {
+    return res.status(503).json({
+      message: process.env.MONGO_URI
+        ? 'Database connection is not ready. Check MongoDB Atlas Network Access (0.0.0.0/0).'
+        : 'MONGO_URI is not configured on the server. Add MONGO_URI in Render Environment Variables.',
+    });
+  }
+  next();
+});
+
 app.use('/api/auth', authRoutes);
 app.use('/api/public', publicRoutes);
 app.use('/api/appointments', appointmentRoutes);

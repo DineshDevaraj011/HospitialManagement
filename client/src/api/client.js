@@ -1,10 +1,17 @@
 import axios from 'axios';
 
-const DEFAULT_API_URL = 'https://hospitialmanagement-1.onrender.com';
+const isLocalhost =
+  typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
+const DEFAULT_API_URL = isLocalhost
+  ? 'http://localhost:5050'
+  : 'https://hospitialmanagement-1.onrender.com';
+
 const apiBase = (import.meta.env.VITE_API_URL || DEFAULT_API_URL).replace(/\/+$/, '');
 
 const api = axios.create({
-  baseURL: `${apiBase}/api`,
+  baseURL: isLocalhost ? `${DEFAULT_API_URL}/api` : `${apiBase}/api`,
 });
 
 api.interceptors.request.use((config) => {
