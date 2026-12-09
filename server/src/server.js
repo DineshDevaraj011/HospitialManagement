@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+import mongoose from 'mongoose';
 import { connectDB } from './config/db.js';
 import { errorHandler } from './middleware/errorHandler.js';
 
@@ -41,7 +42,13 @@ app.use(
 app.use(express.json());
 
 app.get('/api/health', (_req, res) => {
-  res.json({ status: 'ok', service: 'CarePulse Hospital Management API' });
+  const states = ['disconnected', 'connected', 'connecting', 'disconnecting'];
+  res.json({
+    status: 'ok',
+    service: 'CarePulse Hospital Management API',
+    db: states[mongoose.connection.readyState] || 'unknown',
+    hasMongoUri: Boolean(process.env.MONGO_URI),
+  });
 });
 
 app.use('/api/auth', authRoutes);
