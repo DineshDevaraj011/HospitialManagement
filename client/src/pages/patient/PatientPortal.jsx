@@ -262,7 +262,7 @@ function BookAppointment() {
           <input className="form-control" placeholder="e.g. Routine checkup" value={reason} onChange={(e) => setReason(e.target.value)} />
         </div>
 
-        <button type="submit" className="btn btn-primary" disabled={slot}>Confirm Appointment</button>
+        <button type="submit" className="btn btn-primary" disabled={!slot}>Confirm Appointment</button>
       </form>
     </div>
   );
